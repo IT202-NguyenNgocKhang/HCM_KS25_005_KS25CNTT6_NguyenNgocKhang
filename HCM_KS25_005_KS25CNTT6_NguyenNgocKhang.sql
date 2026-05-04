@@ -89,6 +89,6 @@ WHERE player_pos = 'Jungler';
 
 DELETE FROM Teams WHERE team_owner IS NULL;
 
-SELECT * FROM Players WHERE salary BETWEEN 5000000 AND 150000000;
+SELECT * FROM Players WHERE salary >= 5000000 AND salary <= 150000000;
 SELECT * FROM Matches WHERE match_id = 'MS_007';
-SELECT p.Nickname, p.player_pos FROM Players p, Teams t WHERE t.area = 'Vietnam'; 
+SELECT p.Nickname, p.player_pos FROM Players p, Teams t WHERE p.team_id = t.team_id AND t.area = 'Vietnam'; 
